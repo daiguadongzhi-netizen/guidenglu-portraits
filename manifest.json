@@ -1,0 +1,348 @@
+{
+  "repo": "daiguadongzhi-netizen/guidenglu-portraits",
+  "quality": 88,
+  "groups": [
+    {
+      "name": "克莱尔",
+      "slug": "claire",
+      "count": 9,
+      "items": [
+        {
+          "idx": 1,
+          "file": "claire/01.jpg",
+          "label": "默认 · 主立绘",
+          "source": "克莱尔立绘\\克莱尔_v9_白薄裤袜与白薄托胸带.jpg",
+          "width": 843,
+          "height": 1264,
+          "bytes": 155200,
+          "sha256": "d1597d99cfaa0e14a819ec63256bd965f2d9beee03a43df7c6cd7aa87643bf1f",
+          "source_sha256": "648c290ce90d0f13dc7a5a6d569d5cb8120134d4589bb5a01e0421151f66077f"
+        },
+        {
+          "idx": 2,
+          "file": "claire/02.jpg",
+          "label": "A 平视正面",
+          "source": "克莱尔立绘\\多视角_v9\\克莱尔_v9_A_平视正面.jpg",
+          "width": 843,
+          "height": 1264,
+          "bytes": 170566,
+          "sha256": "d48ad2612bea78de5f7641531076b8e87e97a20dd82ba370d791bde7abf6bf5a",
+          "source_sha256": "d7b1073d6fed14a1f6c4230c0cf124821e3fa5a9ed070823c7f3d98b00ec2811"
+        },
+        {
+          "idx": 3,
+          "file": "claire/03.jpg",
+          "label": "B 侧颜平视",
+          "source": "克莱尔立绘\\多视角_v9\\克莱尔_v9_B_侧颜平视.jpg",
+          "width": 843,
+          "height": 1264,
+          "bytes": 149609,
+          "sha256": "8a1f9df6df9c7a43013a5bbad9d1ef4f4a323c5b7d95322361932ecb84ef2593",
+          "source_sha256": "d158c9ff36dc21f12d3a22cb5685518e4e632720c3799c3b4f0fa35a618f77f0"
+        },
+        {
+          "idx": 4,
+          "file": "claire/04.jpg",
+          "label": "C 背影斜后",
+          "source": "克莱尔立绘\\多视角_v9\\克莱尔_v9_C_背影斜后.jpg",
+          "width": 848,
+          "height": 1264,
+          "bytes": 139405,
+          "sha256": "d647d8f6852b4c6e4e723b28117bd951c0af42b6a58bafada189b2b098f08294",
+          "source_sha256": "2e87919689c90db37e16cabf167866b7de25bb0a14cbd57e98b16b8f83860f02"
+        },
+        {
+          "idx": 5,
+          "file": "claire/05.jpg",
+          "label": "D 斜上俯视",
+          "source": "克莱尔立绘\\多视角_v9\\克莱尔_v9_D_斜上俯视.jpg",
+          "width": 843,
+          "height": 1264,
+          "bytes": 171131,
+          "sha256": "d0a7945bfa1ca5047dcaa6258510f862ee25a372ab9e0afe86bf9f129033dce8",
+          "source_sha256": "37f1e2c01b16edaa06ce988e40ecc8cb22e5df51d7c59f62d59af0512c6d4a42"
+        },
+        {
+          "idx": 6,
+          "file": "claire/06.jpg",
+          "label": "v10a 白纱寝衣",
+          "source": "克莱尔立绘\\新装v10\\克莱尔_v10a_白纱夜诊寝衣.jpg",
+          "width": 843,
+          "height": 1264,
+          "bytes": 167705,
+          "sha256": "932b9fef33ec607b11dde840908785df1f36420c48ff472712b1adc0f6ee9581",
+          "source_sha256": "26ebd523365c0750d0fd4d559ae7043b8204df66d9c6e12efec8f70a3674337e"
+        },
+        {
+          "idx": 7,
+          "file": "claire/07.jpg",
+          "label": "v10b 黑纱睡裙",
+          "source": "克莱尔立绘\\新装v10\\克莱尔_v10b_黑纱露背吊带睡裙.jpg",
+          "width": 843,
+          "height": 1264,
+          "bytes": 145489,
+          "sha256": "a06336fa980f6c7f20610b296096df8a5a076dc142deb6c9a67f311f6ba694ba",
+          "source_sha256": "93cf9d61bfabf84ffc775051f5edf264a02a60b3c5853c4ec1e560050dd37786"
+        },
+        {
+          "idx": 8,
+          "file": "claire/08.jpg",
+          "label": "v10c 白纱旗袍",
+          "source": "克莱尔立绘\\新装v10\\克莱尔_v10c_白纱旗袍式修女裙.jpg",
+          "width": 843,
+          "height": 1264,
+          "bytes": 160465,
+          "sha256": "c89570767fba771191cbdb60aca16938713e2ed23ad5766a9dc2b4d79ac9f126",
+          "source_sha256": "4505edaf55e7307f242587ff3712366ae979fe1b1c404ee51257c0ddc5ee3806"
+        },
+        {
+          "idx": 9,
+          "file": "claire/09.jpg",
+          "label": "v10d 黑纱旗袍",
+          "source": "克莱尔立绘\\新装v10\\克莱尔_v10d_黑纱旗袍式开衩修女裙.jpg",
+          "width": 843,
+          "height": 1264,
+          "bytes": 163769,
+          "sha256": "6deeefe8a1d684598c4a48dc92ca525fb408a21d864da95fccfdafb0a85bc87e",
+          "source_sha256": "c2fce7964a3a6175c4d1cb54f575cb9bbb72377bbebecc73b88a0f38f9a715f8"
+        }
+      ]
+    },
+    {
+      "name": "温氏",
+      "slug": "wenshi",
+      "count": 10,
+      "items": [
+        {
+          "idx": 1,
+          "file": "wenshi/01.jpg",
+          "label": "主立绘",
+          "source": "沈蕙立绘\\沈蕙_v8_暗调主立绘.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 231633,
+          "sha256": "0de43a5831eec7ce87c17368ea8187410593dd7cee8ca9d486d3f76d7b86e0ca",
+          "source_sha256": "8e8a9f98c400d0aaf86d737fefa7376fe4ba9319b084a3b276030ecd5398a947"
+        },
+        {
+          "idx": 2,
+          "file": "wenshi/02.jpg",
+          "label": "A 平视正面",
+          "source": "沈蕙立绘\\换装\\换装08b_平视正面_浅紫薄纱透肤.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 226529,
+          "sha256": "3a6d1d5ad999db8d9a8f97b843ff4980479ddb478c74ac4909c1902c04ebc21b",
+          "source_sha256": "8efb7597b05d76a47cabec816c0dc5da53ec424493cbea9dc714a5ad0911dd66"
+        },
+        {
+          "idx": 3,
+          "file": "wenshi/03.jpg",
+          "label": "B 侧颜平视",
+          "source": "沈蕙立绘\\换装\\换装09b_侧颜平视_黛青薄纱开衩旗袍.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 218605,
+          "sha256": "0f03e8eda97e9f7968d148a153f92bb36ac653819473ae417d45059548a20bcd",
+          "source_sha256": "02ea7ed89f1cb949dbaea3aace359298e3b1adc71fb877d373053140a647f3b0"
+        },
+        {
+          "idx": 4,
+          "file": "wenshi/04.jpg",
+          "label": "C 背影斜后",
+          "source": "沈蕙立绘\\换装\\换装10b_背影斜后_露背薄纱长裙更薄.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 226776,
+          "sha256": "2d6ea8b67d2ed9e6d2bed1cf6c042dcd3759ab7b5cb5813123e3e57a7dc297b3",
+          "source_sha256": "cbd6bd8c7ca8c476807e01d105035301af8a403f540be67ef7ce1be0dadef91e"
+        },
+        {
+          "idx": 5,
+          "file": "wenshi/05.jpg",
+          "label": "D 斜上俯视",
+          "source": "沈蕙立绘\\换装\\换装11b_斜上俯视_闺房薄纱寝裙更薄.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 250574,
+          "sha256": "268f24c400eb53eb4323a2f54e6ee0fd142258193b5ba9738f770ae536f59b42",
+          "source_sha256": "610519d5865bb8d00156cce87ade0978b00b0342477c98435753a054f5ded7bd"
+        },
+        {
+          "idx": 6,
+          "file": "wenshi/06.jpg",
+          "label": "黛青旗袍",
+          "source": "沈蕙立绘\\换装\\换装01_黛青提花旗袍.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 293991,
+          "sha256": "d09baf8df746ab7ec2182434258d4a89129b23a0d565bdde76c2d30fb064adfd",
+          "source_sha256": "d656dbef2a8780b60d2560e8e2506ee8c56c32e528ac92b04403bd13f9add608"
+        },
+        {
+          "idx": 7,
+          "file": "wenshi/07.jpg",
+          "label": "奶杏雾蓝",
+          "source": "沈蕙立绘\\换装\\换装02_奶杏雾蓝.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 249099,
+          "sha256": "209af7079f0bde1db700570fc2e5dd5ca8058c7a1ce28ff2c035609feca44605",
+          "source_sha256": "c49ad091a8a4a09ac17b07294d1075644b025150561b07d88690fba2b22b7f36"
+        },
+        {
+          "idx": 8,
+          "file": "wenshi/08.jpg",
+          "label": "麦色斗篷",
+          "source": "沈蕙立绘\\换装\\换装04_麦色斗篷冬装.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 251681,
+          "sha256": "5cf050e84c12273bfdd6b13ca81788e4fb015729be58576cf8f4b9f828912a0e",
+          "source_sha256": "ade135fa6f5a98e1ea53558edf355e05bc2329c7e1a2f8f24cab4bf9c4478bd7"
+        },
+        {
+          "idx": 9,
+          "file": "wenshi/09.jpg",
+          "label": "墨青高开衩",
+          "source": "沈蕙立绘\\换装\\换装05_暗调墨青高开衩全身.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 216163,
+          "sha256": "a7e9897ebb6ed80313c75659ccc12dff7e943600de596b1ef2d8cd7c72c64384",
+          "source_sha256": "76e0404a33029ce7040d0745b141c2050f4815d81900068865b6132781c84f42"
+        },
+        {
+          "idx": 10,
+          "file": "wenshi/10.jpg",
+          "label": "薄纱寝衣",
+          "source": "沈蕙立绘\\换装\\换装06_暗调闺房薄纱寝衣全身.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 236759,
+          "sha256": "f456012f3348718c6b20679b4be85d73330f7e449ca5c156dd9e2d8d8e53aa32",
+          "source_sha256": "a329aaf71425be0329e7e3f5bd0e8897d118ecd3be15e564b5c4273a51973cd4"
+        }
+      ]
+    },
+    {
+      "name": "温蘅",
+      "slug": "wenheng",
+      "count": 10,
+      "items": [
+        {
+          "idx": 1,
+          "file": "wenheng/01.jpg",
+          "label": "主立绘",
+          "source": "阿蘅立绘\\温蘅_v1_暗调主立绘.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 308349,
+          "sha256": "a8d14c6f66a95b0cb6c42d771b1ad66a29eae67a86d6c227a676b1b13b01b6c9",
+          "source_sha256": "197d5697bc8aeefeda58950a4b5438236c960ad67b92f42d194ec8d54a01ac1c"
+        },
+        {
+          "idx": 2,
+          "file": "wenheng/02.jpg",
+          "label": "A 平视正面",
+          "source": "阿蘅立绘\\换装\\换装09_平视正面_削肩薄纱旗袍.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 264912,
+          "sha256": "b92fe83d083a0065606ffcc48da9ab5800aba9018d605d62a738a3e4b4a2e502",
+          "source_sha256": "0e0b59043eed10f53853185c8dc9ef37b0eabe402a1bd72320cdd04e7adbf3b1"
+        },
+        {
+          "idx": 3,
+          "file": "wenheng/03.jpg",
+          "label": "B 侧颜平视",
+          "source": "阿蘅立绘\\换装\\换装10_侧颜平视_妆台薄纱长裙.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 242065,
+          "sha256": "789460eae1a38719eb5b2ffa57911552f68376d11a74ebd0c1f30c7831f2d8d9",
+          "source_sha256": "cebb35443f02630c66ed42d37392998bb95ec94ae6c38e21e57096dfe1191af8"
+        },
+        {
+          "idx": 4,
+          "file": "wenheng/04.jpg",
+          "label": "C 背影斜后",
+          "source": "阿蘅立绘\\换装\\换装11_背影斜后_露背薄纱旗袍.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 260826,
+          "sha256": "ee53944af46726ffe12292ef6570ef905c2f3cc2b086e0f20bbb7d71e32a278c",
+          "source_sha256": "d9c5ffb519af29ed12ef0b7fadd11ecc8f1746d50c2519a356366ba2d21bedb5"
+        },
+        {
+          "idx": 5,
+          "file": "wenheng/05.jpg",
+          "label": "D 斜上俯视",
+          "source": "阿蘅立绘\\换装\\换装12_斜上俯视_榻上薄纱寝裙.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 280336,
+          "sha256": "3d8ebf1bcbe2e7235540bac432ccf9473765ae2e3d93383438b5c4f3014fdcfa",
+          "source_sha256": "b6da56363b339c85e06ceadc048caacb2371be41bab78e7c28618c51f3cd5512"
+        },
+        {
+          "idx": 6,
+          "file": "wenheng/06.jpg",
+          "label": "浅碧旗袍",
+          "source": "阿蘅立绘\\换装\\换装01_浅碧夏装旗袍.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 286391,
+          "sha256": "fb9f52376d8b95cd0a326b74a3299ffe75c6eebbb6e91c4766d7c8213b47b2f9",
+          "source_sha256": "8c20f2e82be9d19c11cd469da74457d1c1b9f3a8b17fbadc15d45f209d15bbae"
+        },
+        {
+          "idx": 7,
+          "file": "wenheng/07.jpg",
+          "label": "月白袄裙",
+          "source": "阿蘅立绘\\换装\\换装02_月白袄裙.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 281896,
+          "sha256": "8058868d4c8ea92679103aceb3710d1a95eeaebed77847d601898a552f7279f6",
+          "source_sha256": "feda6f2bc9be4dfde8ec191073f691cfe0dbc96f1c34159af4f59a05c4150956"
+        },
+        {
+          "idx": 8,
+          "file": "wenheng/08.jpg",
+          "label": "杏色斗篷",
+          "source": "阿蘅立绘\\换装\\换装03_杏色斗篷冬装.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 290597,
+          "sha256": "7f9b842f5cce0cd7046b289d405b41f5459dd4d6819dadc2f49d88613a85ccb3",
+          "source_sha256": "d0c361fa3001ea4cf1a3e2d32d652abf280b66c7bcbbf5bb05b19c88b00082c3"
+        },
+        {
+          "idx": 9,
+          "file": "wenheng/09.jpg",
+          "label": "月夜回廊",
+          "source": "阿蘅立绘\\换装\\换装05_月夜回廊_露肩高开衩.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 299278,
+          "sha256": "1565096fbd52090cf28b3cb8caa000ab09f5fe20cbb272a1b0ae5d634caf3a86",
+          "source_sha256": "1033d5ba76f6b1ebaf13e34e237faeae1801cdd0b0616b408c9fa9fa0614ac9a"
+        },
+        {
+          "idx": 10,
+          "file": "wenheng/10.jpg",
+          "label": "闺房寝裙",
+          "source": "阿蘅立绘\\换装\\换装06_闺房夜灯_真丝寝裙.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 249723,
+          "sha256": "e2ca512012e8dd95a06a47b45f0da34ed57efaa63e0539d86a09513d457c0177",
+          "source_sha256": "bb94757eb7e99cc943f53854992657aea35d8ea8395cc94b6d2e06e33a8e9f61"
+        }
+      ]
+    }
+  ],
+  "total_files": 29,
+  "total_bytes": 6589522
+}
