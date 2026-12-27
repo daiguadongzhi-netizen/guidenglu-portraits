@@ -341,8 +341,70 @@
           "source_sha256": "bb94757eb7e99cc943f53854992657aea35d8ea8395cc94b6d2e06e33a8e9f61"
         }
       ]
+    },
+    {
+      "name": "胡绯",
+      "slug": "hufei",
+      "count": 5,
+      "items": [
+        {
+          "idx": 1,
+          "file": "hufei/01.jpg",
+          "label": "主立绘 · 暗调",
+          "source": "胡绯立绘\\胡绯_v1_暗调主立绘.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 232458,
+          "sha256": "396db76cc8ebc7cf00d7a2a6a0bbb17c8936f6663076abb540d1972bd8e77a88",
+          "source_sha256": "04c9dfa7471b263493cd0d318c4a4ca0870c634efd7e73fd2b6f86cb39725772"
+        },
+        {
+          "idx": 2,
+          "file": "hufei/02.jpg",
+          "label": "主立绘 · 狐耳",
+          "source": "胡绯立绘\\胡绯_v2_狐耳暗调主立绘.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 250576,
+          "sha256": "3dfaf9a5371764d993c537fdfb2ff63516811e6bccb4bea47449873162debb54",
+          "source_sha256": "8a81dc0771a5b25ee603b5d04e831245b3cd8d44b3ed1f5bf46c7c9e2e3be708"
+        },
+        {
+          "idx": 3,
+          "file": "hufei/03.jpg",
+          "label": "多视角 · 赤足脚踩",
+          "source": "胡绯立绘\\多视角\\胡绯_多视角01_赤足脚踩.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 222455,
+          "sha256": "0d3045147325b4dd0fd318b54eb916042a7a892e6fd1b9a2d2d4ce3eec264b14",
+          "source_sha256": "998fa547c8b0d154a88381f3a66c07ec55ba546bd2e54c98ec31fd9f40e6cb0c"
+        },
+        {
+          "idx": 4,
+          "file": "hufei/04.jpg",
+          "label": "多视角 · 椅上坐姿",
+          "source": "胡绯立绘\\多视角\\胡绯_多视角02_椅上坐姿.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 234007,
+          "sha256": "e20d2bb202763e83a578c4ca3b6362063058cfb0d8843adc5889b7eda408b57e",
+          "source_sha256": "8fb069a2a320f4a0cf063320334c5b55961a51eaca0c67a4d8092e3dd2568dff"
+        },
+        {
+          "idx": 5,
+          "file": "hufei/05.jpg",
+          "label": "多视角 · 床榻跪坐",
+          "source": "胡绯立绘\\多视角\\胡绯_多视角03_跪坐床榻.png",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 216592,
+          "sha256": "f921d06efe034e2f2a52e4e971b114ef45c80c3f4a375df37df4b2409f4823d7",
+          "source_sha256": "b6b05e9bbf271e4da4bd91cdfa0e52b48b9819e97f488ea3ae89f1cc2ed85004"
+        }
+      ]
     }
   ],
-  "total_files": 29,
-  "total_bytes": 6589522
+  "total_files": 34,
+  "total_bytes": 7745610
 }
